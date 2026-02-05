@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Convertidor</string>
+    <string name="titulo">Convertidor de grados</string>
+
+    <string name="Celsius">C°</string>
+    <string name="Kelvin">K°</string>
+    <string name="Fahrenheit">F°</string>
+
+    <string name="btn_celsius">°C</string>
+    <string name="btn_fahrenheit">°F</string>
+    <string name="btn_kelvin">°K</string>
+
+    <string name="hint_input">ingresa un numero...</string>
+</resources>
